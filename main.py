@@ -1,5 +1,6 @@
 i = 1
 expenses = []
+total = 0
 while i <= 3:
     Expense = (input("enter the expense name: "))
     Amount = int(input("enter the amount you spent:"))
@@ -10,3 +11,7 @@ while i <= 3:
     i += 1
 print(expenses)
 
+for x in expenses:
+    total = expenses[x]["Amount"]
+    total += total
+print(total)
