@@ -1,4 +1,4 @@
-i = 1
+'''i = 1
 expenses = []
 total = 0
 while i <= 3:
@@ -17,3 +17,15 @@ for x in expenses:
     print(f"{name_exp}: {amount}")
 print(f"\n ---------------\n")
 print(f"Total Expenses : {total}")
+
+
+def add_expense(expense_name,amount,category="General"):
+    print(f"=========\n {expense_name} : {amount} , {category}")
+add_expense("luch",80)
+add_expense("bus",70,"travel")
+'''
+def calculate_total(*Amounts):
+    return (sum(Amounts))
+
+a = calculate_total(100,50,25)
+print(a)
